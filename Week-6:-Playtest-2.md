@@ -3,7 +3,7 @@ The initial plan for this playtest was to implement a mechanic where the player 
 
 This prototype thus consisted of a large room with pillars and high platforms and a shallow trench in the center. The camera is in the first person, and the player character can use right click to throw puck-like disks which collide with, but do not influence other objects except themselves. Due to physics quirks, the pucks stop moving very slowly and keep fluttering about and colliding with eachother for a long while.
 
-My design questions had to be changed at the last minute since I was not able to get most of my planned mechanics working. Most of my information relies on comments the players offered of their own volition.
+My survey questions had to be changed at the last minute since I was not able to get most of my planned mechanics working. The initial design question was intended to observe how ricocheting platforms would enable players to exercise their understanding of throwing and physics and how they would enable players to explore the environment. Since the main features were not functional, I did not have specific design questions for this version of the prototype and decided to simply observe how players approached throwing pucks. Most of my information relies on comments the players offered of their own volition.
 
 ## Questions
 * How do you feel about the size of the pucks?
